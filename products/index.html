@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Products &amp; Services — Xevigo" data-title-zh="产品与服务 —— Xevigo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products &amp; Services — Xevigo</title>
+  <script>
+    (function () {
+      try {
+        var el = document.documentElement;
+        var saved = localStorage.getItem('xv-locale');
+        var loc = saved || ((navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+        el.setAttribute('data-locale', loc);
+        el.setAttribute('lang', loc === 'zh' ? 'zh-Hans' : 'en');
+        var te = el.getAttribute('data-title-en'), tz = el.getAttribute('data-title-zh');
+        if (te && tz) document.title = loc === 'zh' ? tz : te;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="What Xevigo makes: the free AirGameBox app for iPhone, and custom software and digital creative work by inquiry.">
+  <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#19c7b4">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="logo">
+        <img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">
+        Xevigo
+      </a>
+      <ul class="nav-links">
+        <li class="hide-mobile"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+        <li><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
+        <li class="hide-mobile"><a href="/terms/"><span data-l="en">Terms</span><span data-l="zh">条款</span></a></li>
+        <li><a href="/#download" class="nav-cta"><span data-l="en">Get the App</span><span data-l="zh">获取应用</span></a></li>
+        <li><button class="lang-toggle" type="button" aria-label="Switch language / 切换语言">🌐 <span data-l="en">中文</span><span data-l="zh">EN</span></button></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-l="en">Products &amp; Services</h1>
+      <h1 data-l="zh">产品与服务</h1>
+      <p class="meta" data-l="en">What Xevigo makes today, and how to reach us about it.</p>
+      <p class="meta" data-l="zh">Xevigo 目前提供的产品与服务，以及联系方式。</p>
+    </div>
+  </section>
+
+  <main class="content">
+    <h2 data-l="en">Apps</h2>
+    <h2 data-l="zh">应用</h2>
+    <div class="support-grid">
+      <div class="support-card">
+        <div class="feature-icon fi-1">🎮</div>
+        <h3>AirGameBox</h3>
+        <p data-l="en">A collection of casual games for iPhone, with solo, AI, nearby and remote friend play.</p>
+        <p data-l="zh">一款 iPhone 休闲游戏合集，支持单人、AI、附近联机和远程好友对战。</p>
+        <p data-l="en"><strong>Price:</strong> Free. No ads, subscriptions or in-app purchases in the current version.</p>
+        <p data-l="zh"><strong>价格：</strong>免费。当前版本无广告、无订阅、无内购。</p>
+        <a class="card-link" href="https://apps.apple.com/app/id6777193583"><span data-l="en">View on the App Store</span><span data-l="zh">在 App Store 查看</span></a>
+      </div>
+    </div>
+
+    <h2 data-l="en">Services</h2>
+    <h2 data-l="zh">服务</h2>
+    <div class="support-grid">
+      <div class="support-card">
+        <div class="feature-icon fi-2">🛠️</div>
+        <h3 data-l="en">Custom software &amp; digital creative work</h3>
+        <h3 data-l="zh">定制软件与数字创意服务</h3>
+        <p data-l="en">Small apps, games, websites and related digital assets, scoped per project.</p>
+        <p data-l="zh">按项目定制的小型应用、游戏、网站及相关数字素材。</p>
+        <p data-l="en"><strong>Availability:</strong> By inquiry only. Nothing is sold through this website yet. Scope, price and currency are agreed in writing before any payment.</p>
+        <p data-l="zh"><strong>提供方式：</strong>仅接受咨询。目前本网站不在线销售任何服务。范围、价格和币种在付款前以书面形式确认。</p>
+        <a class="card-link" href="mailto:support@xevigo.com?subject=Xevigo%20Services%20Inquiry"><span data-l="en">Send an inquiry</span><span data-l="zh">发送咨询</span></a>
+      </div>
+    </div>
+
+    <h2 data-l="en">Contact</h2>
+    <h2 data-l="zh">联系我们</h2>
+    <p data-l="en">Email <a href="mailto:support@xevigo.com">support@xevigo.com</a>. We typically reply within <strong>1–2 business days</strong>. For app help, see <a href="/support/">Support</a>; for how we handle data and use of our apps, see the <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Use</a>.</p>
+    <p data-l="zh">邮箱：<a href="mailto:support@xevigo.com">support@xevigo.com</a>，通常在 <strong>1–2 个工作日</strong>内回复。应用使用问题请看<a href="/support/">支持</a>页；数据处理和使用规则请看<a href="/privacy/">隐私政策</a>与<a href="/terms/">使用条款</a>。</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo">
+        <img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">
+        Xevigo
+      </a>
+      <ul class="footer-links">
+        <li><a href="/products/"><span data-l="en">Products &amp; Services</span><span data-l="zh">产品与服务</span></a></li>
+        <li><a href="/support/"><span data-l="en">Support</span><span data-l="zh">支持</span></a></li>
+        <li><a href="/privacy/"><span data-l="en">Privacy Policy</span><span data-l="zh">隐私政策</span></a></li>
+        <li><a href="/terms/"><span data-l="en">Terms of Use</span><span data-l="zh">使用条款</span></a></li>
+      </ul>
+      <p class="footer-copy"><span data-l="en">© 2026 Xevigo. All rights reserved.</span><span data-l="zh">© 2026 Xevigo. 保留所有权利。</span></p>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
