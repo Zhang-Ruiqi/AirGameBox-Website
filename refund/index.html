@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Refund & Cancellation Policy — Xevigo" data-title-zh="退款与取消政策 —— Xevigo">
+<html lang="en" data-title-en="Refund &amp; Cancellation Policy — Xevigo" data-title-zh="退款与取消政策 —— Xevigo">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,13 +17,22 @@
       } catch (e) {}
     })();
   </script>
-  <meta name="description" content="How refunds and cancellations work for AirGameBox and other Xevigo purchases.">
+  <meta name="description" content="Refund and cancellation policy for Xevigo products and services: scope, how to request a refund, processing expectations, and exceptions.">
   <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
   <meta name="theme-color" content="#19c7b4">
   <link rel="stylesheet" href="/assets/style.css">
+  <!-- Stripe preparation (placeholder only — no payment integration is active):
+       This page is intended to be the visible refund entry point for any future
+       Stripe Checkout / Payment Links offering, as required by Stripe review.
+       Key hygiene: only a publishable key may ever appear in frontend code, and
+       only as an explicit placeholder (e.g. "pk_test_PLACEHOLDER"). Secret keys
+       (sk_ prefix), restricted keys (rk_ prefix), and webhook secrets (whsec_
+       prefix) must NEVER be placed in this repository or any client-side code.
+       See /STRIPE_PREP.md for the full review checklist. Do not present this
+       page as evidence that payments are live. -->
 </head>
 <body>
   <header class="site-header">
@@ -42,18 +51,24 @@
     <section class="page-hero">
     <div class="container">
       <h1 data-l="en">Refund &amp; Cancellation Policy</h1><h1 data-l="zh">退款与取消政策</h1>
-      <p class="meta" data-l="en">Last updated: December 1, 2026 · Applies to AirGameBox and other Xevigo purchases</p>
-      <p class="meta" data-l="zh">最后更新：2026 年 12 月 1 日 · 适用于 AirGameBox 及其他 Xevigo 购买</p>
+      <p class="meta" data-l="en">Last updated: December 17, 2026 · Applies to AirGameBox and other Xevigo purchases</p>
+      <p class="meta" data-l="zh">最后更新：2026 年 12 月 17 日 · 适用于 AirGameBox 及其他 Xevigo 购买</p>
     </div>
   </section>
 
   <main class="content">
     <p data-l="en">We want every purchase to feel fair. If you are not satisfied with something you paid for, we support a full refund. This page explains how to request one and how to cancel.</p>
     <p data-l="zh">我们希望每一笔购买都让你觉得公平。如果你对付费内容不满意，我们支持全额退款。本页说明如何申请退款以及如何取消。</p>
+    <div class="notice-card">
+      <p data-l="en"><strong>Draft status:</strong> AirGameBox is currently free to download and use, and no paid product or service is being sold at this time. This policy is prepared so that the site already contains a complete, visible refund entry for any paid offering Xevigo may introduce in the future. Every specific business fact — refund windows, percentages, processing timeframes, and the official contact channel — is marked <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> and must be confirmed and completed by the Owner before this policy is used for live payments or submitted for any payment-provider review.</p>
+      <p data-l="zh"><strong>草稿状态：</strong>AirGameBox 当前免费下载和使用，目前没有任何付费产品或服务在售。本政策预先准备完整、可见的退款入口，以便 Xevigo 未来推出任何付费产品或服务时直接使用。所有具体业务事实——退款期限、比例、处理周期和官方联系渠道——均标记为<strong>〔待 Owner 确认〕</strong>，在用于真实收款或提交任何支付服务商审核之前，必须由 Owner 确认并补全。</p>
+    </div>
 
     <h2 data-l="en">1. What Is Paid Today</h2><h2 data-l="zh">1. 目前的收费情况</h2>
     <p data-l="en">The current version of AirGameBox is free and contains no advertising, subscriptions, or in-app purchases. If we add paid features later, such as in-app purchases of game items, this policy will apply to them.</p>
     <p data-l="zh">当前版本的 AirGameBox 免费，不包含广告、订阅或应用内购买。如果以后加入付费功能（例如游戏道具的应用内购买），将适用本政策。</p>
+    <p data-l="en"><strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — whether and when paid products or services will be offered, through which channels (for example, Stripe Checkout or Stripe Payment Links), and at what prices.</p>
+    <p data-l="zh"><strong>〔待 Owner 确认〕</strong>——是否会以及何时推出付费产品或服务、通过哪些渠道（例如 Stripe Checkout 或 Stripe Payment Links）以及定价如何。</p>
 
     <h2 data-l="en">2. In-App Purchases (App Store)</h2><h2 data-l="zh">2. 应用内购买（App Store）</h2>
     <p data-l="en">In-app purchases are processed and billed by Apple, so Apple handles the refund itself. To request a full refund, go to <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>, sign in with your Apple Account, choose the purchase, and select "Request a refund." If you have any trouble, email us and we will help you through the request.</p>
@@ -62,18 +77,42 @@
     <h2 data-l="en">3. Purchases Made Directly From Xevigo</h2><h2 data-l="zh">3. 直接向 Xevigo 购买</h2>
     <p data-l="en">For anything you buy directly from us on this website or by invoice, email <a href="mailto:support@xevigo.com?subject=Refund%20request">support@xevigo.com</a> with your order details and we will issue a full refund to your original payment method.</p>
     <p data-l="zh">对于你通过本网站或发票直接向我们购买的任何内容，请将订单信息发送至 <a href="mailto:support@xevigo.com?subject=Refund%20request">support@xevigo.com</a>，我们会全额退款至你的原支付方式。</p>
+    <p data-l="en">To help us process your request, please include: your order or payment reference (if any), the purchase date, the product or service concerned, and the reason for your request. Your AirGameBox account identifier (such as your friend code) can also help us locate the purchase.</p>
+    <p data-l="zh">为便于我们处理您的申请，请附上：订单或支付凭证编号（如有）、购买日期、涉及的产品或服务，以及申请退款的原因。提供您的 AirGameBox 账号标识（例如好友码）也有助于我们定位该笔购买。</p>
+    <p data-l="en"><strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — whether support@xevigo.com receives mail; the Owner should verify this mailbox before it is relied on for refund requests.</p>
+    <p data-l="zh"><strong>〔待 Owner 确认〕</strong>——support@xevigo.com 是否真实收信；Owner 应在将其作为退款联系渠道之前先行验证。</p>
 
     <h2 data-l="en">4. Cancellation</h2><h2 data-l="zh">4. 取消</h2>
     <p data-l="en">We do not currently sell subscriptions. If we offer one through the App Store in the future, you can cancel it at any time in your iPhone Settings: tap your name, then Subscriptions. Cancelling stops the next renewal. For an order placed directly with us, email us to cancel at any time; an order cancelled before delivery is refunded in full.</p>
     <p data-l="zh">我们目前不销售订阅。如果将来通过 App Store 提供订阅，你可以随时在 iPhone 的“设置”中取消：点击你的名字，再点“订阅”。取消后将不再自动续订。对于直接向我们下的订单，你可以随时发邮件取消；在交付前取消的订单将全额退款。</p>
 
-    <h2 data-l="en">5. Your Rights</h2><h2 data-l="zh">5. 你的权利</h2>
+    <h2 data-l="en">5. Review and Processing</h2><h2 data-l="zh">5. 审核与处理周期</h2>
+    <p data-l="en">We will review each request and respond with a decision. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — the target timeframes for first response and final decision (for example, within a specific number of business days); no specific timeframe may be represented to customers until the Owner confirms it.</p>
+    <p data-l="zh">我们将审核每笔申请并作出决定。<strong>〔待 Owner 确认〕</strong>——首次响应和最终决定的目标时限（例如若干个工作日内）；在 Owner 确认之前，不得向客户承诺任何具体时限。</p>
+    <p data-l="en">If a refund is approved, it will be issued through the original payment method wherever the payment provider supports this. The time for a refund to appear on your statement depends on your bank or payment provider and is outside our control. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — refund processing timeframes and whether any fees apply.</p>
+    <p data-l="zh">如退款获得批准，将通过原支付方式退还（以支付服务商支持为准）。退款到账时间取决于您的银行或支付服务商，不在我们的控制范围内。<strong>〔待 Owner 确认〕</strong>——退款处理周期，以及是否收取任何费用。</p>
+
+    <h2 data-l="en">6. Eligibility and Exceptions</h2><h2 data-l="zh">6. 退款条件与例外</h2>
+    <p data-l="en">Statutory consumer rights in your country or region — including any mandatory right of withdrawal, cancellation, or refund — are not limited or excluded by this Policy. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — the jurisdiction-specific consumer rules this business must follow before selling.</p>
+    <p data-l="zh">您所在国家或地区的法定消费者权利——包括任何强制性的撤回、取消或退款权利——不受本政策限制或排除。<strong>〔待 Owner 确认〕</strong>——本业务在销售前必须遵守的各司法辖区消费者规则。</p>
+    <p data-l="en">Subject to those rights, the eligibility criteria for refunds of digital content and any future paid offerings, and the list of exceptions (for example, content already delivered or consumed), will be defined here once paid offerings exist. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — the eligibility criteria and exceptions list.</p>
+    <p data-l="zh">在不影响上述权利的前提下，数字内容及未来付费产品的退款适用条件、以及例外情形清单（例如已交付或已消耗的内容），将在付费产品上线后于本节明确。<strong>〔待 Owner 确认〕</strong>——退款适用条件与例外清单。</p>
+
+    <h2 data-l="en">7. Chargebacks and Disputes</h2><h2 data-l="zh">7. 拒付与争议</h2>
+    <p data-l="en">If you have a billing problem, please contact us before filing a chargeback with your bank or payment provider so that we can try to resolve it directly. If a chargeback is filed, we may need to provide transaction details to the payment provider to respond. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — the dispute-handling procedure and responsible contact.</p>
+    <p data-l="zh">如果您遇到计费问题，请先联系我们，而不是直接向银行或支付服务商发起拒付，以便我们直接解决。如发生拒付，我们可能需要向支付服务商提供交易详情以作回应。<strong>〔待 Owner 确认〕</strong>——争议处理流程及负责联系人。</p>
+
+    <h2 data-l="en">8. Changes to This Policy</h2><h2 data-l="zh">8. 政策变更</h2>
+    <p data-l="en">We may update this Policy as our products, sales channels, or legal requirements change. We will revise the date above and provide additional notice where required. Continued purchases after an update take effect mean you accept the revised Policy.</p>
+    <p data-l="zh">我们可能随产品、销售渠道或法律要求的变化更新本政策。更新时我们将修改上方日期，并在需要时提供额外通知。更新生效后继续购买，即表示您接受修订后的政策。</p>
+
+    <h2 data-l="en">9. Your Rights</h2><h2 data-l="zh">9. 你的权利</h2>
     <p data-l="en">This policy does not limit any refund or cancellation rights you have under the consumer laws where you live.</p>
     <p data-l="zh">本政策不会限制你依据居住地消费者保护法律享有的任何退款或取消权利。</p>
 
-    <h2 data-l="en">6. Contact Us</h2><h2 data-l="zh">6. 联系我们</h2>
-    <p data-l="en">Questions about a purchase, refund, or cancellation can be sent to <a href="mailto:support@xevigo.com">support@xevigo.com</a> or through our <a href="/support/">Support page</a>.</p>
-    <p data-l="zh">如对购买、退款或取消有任何问题，请发送邮件至 <a href="mailto:support@xevigo.com">support@xevigo.com</a>，或访问我们的<a href="/support/">支持页面</a>。</p>
+    <h2 data-l="en">10. Contact Us</h2><h2 data-l="zh">10. 联系我们</h2>
+    <p data-l="en">Questions about a purchase, refund, or cancellation can be sent to <a href="mailto:support@xevigo.com">support@xevigo.com</a> or through our <a href="/support/">Support page</a>. <strong>[Pending Owner confirmation / 待 Owner 确认]</strong> — whether a web contact form will be provided (no form backend exists in this website repository at this time).</p>
+    <p data-l="zh">如对购买、退款或取消有任何问题，请发送邮件至 <a href="mailto:support@xevigo.com">support@xevigo.com</a>，或访问我们的<a href="/support/">支持页面</a>。<strong>〔待 Owner 确认〕</strong>——是否提供网页联系表单（本网站仓库目前不存在表单后端）。</p>
   </main>
 
   <footer class="site-footer">
