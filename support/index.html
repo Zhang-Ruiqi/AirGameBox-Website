@@ -27,14 +27,21 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main"><span data-l="en">Skip to content</span><span data-l="zh">跳转到主要内容</span></a>
+
   <header class="site-header">
     <div class="container nav">
       <a href="/" class="logo">
         <img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">
         Xevigo
       </a>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu / 打开菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+      </button>
+      <ul class="nav-links" id="site-nav-menu">
         <li class="hide-mobile"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+        <li><a href="/products/"><span data-l="en">Products</span><span data-l="zh">产品</span></a></li>
+        <li><a href="/support/" aria-current="page"><span data-l="en">Support</span><span data-l="zh">支持</span></a></li>
         <li><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
         <li class="hide-mobile"><a href="/terms/"><span data-l="en">Terms</span><span data-l="zh">条款</span></a></li>
         <li><a href="/#download" class="nav-cta"><span data-l="en">Get the App</span><span data-l="zh">获取应用</span></a></li>
@@ -52,7 +59,7 @@
     </div>
   </section>
 
-  <main class="content">
+  <main class="content" id="main">
     <h2 data-l="en">Get in touch</h2>
     <h2 data-l="zh">联系我们</h2>
     <p data-l="en">The fastest way to reach us is by email. We read every message and typically reply within <strong>1–2 business days</strong>.</p>

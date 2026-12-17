@@ -27,22 +27,30 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main"><span data-l="en">Skip to content</span><span data-l="zh">跳转到主要内容</span></a>
+
   <header class="site-header">
     <div class="container nav">
       <a href="/" class="logo">
         <img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">
         Xevigo
       </a>
-      <ul class="nav-links">
-        <li class="hide-mobile"><a href="/#features"><span data-l="en">Features</span><span data-l="zh">功能</span></a></li>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu / 打开菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+      </button>
+      <ul class="nav-links" id="site-nav-menu">
+        <li><a href="/" aria-current="page"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+        <li><a href="/products/"><span data-l="en">Products</span><span data-l="zh">产品</span></a></li>
         <li><a href="/support/"><span data-l="en">Support</span><span data-l="zh">支持</span></a></li>
-        <li class="hide-mobile"><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
+        <li><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
+        <li><a href="/terms/"><span data-l="en">Terms</span><span data-l="zh">条款</span></a></li>
         <li><a href="/#download" class="nav-cta"><span data-l="en">Get the App</span><span data-l="zh">获取应用</span></a></li>
         <li><button class="lang-toggle" type="button" aria-label="Switch language / 切换语言">🌐 <span data-l="en">中文</span><span data-l="zh">EN</span></button></li>
       </ul>
     </div>
   </header>
 
+  <main id="main">
   <!-- Hero -->
   <section class="hero">
     <div class="blob blob-1"></div>
@@ -76,8 +84,8 @@
             <div class="app-tag"><span data-l="en">Tap. Play. Smile.</span><span data-l="zh">轻点 · 畅玩 · 微笑</span></div>
           </div>
         </div>
-        <div class="float-chip chip-1"><span class="emoji">🎮</span> <span data-l="en">Instant fun</span><span data-l="zh">即刻畅玩</span></div>
-        <div class="float-chip chip-2"><span class="emoji">✨</span> <span data-l="en">Ten games inside</span><span data-l="zh">内置十款游戏</span></div>
+        <div class="float-chip chip-1"><span class="emoji" aria-hidden="true">🎮</span> <span data-l="en">Instant fun</span><span data-l="zh">即刻畅玩</span></div>
+        <div class="float-chip chip-2"><span class="emoji" aria-hidden="true">✨</span> <span data-l="en">Ten games inside</span><span data-l="zh">内置十款游戏</span></div>
       </div>
     </div>
   </section>
@@ -94,28 +102,28 @@
       </div>
       <div class="features-grid">
         <div class="feature-card">
-          <div class="feature-icon fi-1">⚡️</div>
+          <div class="feature-icon fi-1" aria-hidden="true">⚡️</div>
           <h3 data-l="en">Pick up &amp; play</h3>
           <h3 data-l="zh">即开即玩</h3>
           <p data-l="en">Zero learning curve. Open the app and you're playing within seconds — perfect for commutes, queues, and coffee breaks.</p>
           <p data-l="zh">零学习成本。打开应用几秒内就能开玩——通勤、排队、喝咖啡的间隙都合适。</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon fi-2">🎁</div>
+          <div class="feature-icon fi-2" aria-hidden="true">🎁</div>
           <h3 data-l="en">A box full of games</h3>
           <h3 data-l="zh">一整盒游戏</h3>
           <p data-l="en">A curated collection of ten bite-sized challenges — Block Battle, Tile Match Battle, Gomoku, Chinese Chess, Mini Clash, Tiny Fight, Bubble Shooter, Pool, Bomb Man, and Tank Battle.</p>
           <p data-l="zh">精心打磨的十款小游戏：方块大战、方块消除大战、五子棋、中国象棋、小小部落、小小乱斗、泡泡龙、台球、炸弹人和坦克大战。</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon fi-3">🪶</div>
+          <div class="feature-icon fi-3" aria-hidden="true">🪶</div>
           <h3 data-l="en">Light &amp; friendly</h3>
           <h3 data-l="zh">轻巧友好</h3>
           <p data-l="en">Small download, smooth performance, and a cheerful design that's easy on your eyes and your battery.</p>
           <p data-l="zh">下载小巧，运行流畅，明快的设计对眼睛和电量都很友好。</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon fi-4">🔒</div>
+          <div class="feature-icon fi-4" aria-hidden="true">🔒</div>
           <h3 data-l="en">Play with peace of mind</h3>
           <h3 data-l="zh">安心畅玩</h3>
           <p data-l="en">Start with a guest profile. Sign in with Apple is optional for account recovery. No ads, no tracking, and clear controls for privacy, reporting, blocking, and account deletion.</p>
@@ -137,9 +145,9 @@
         <p data-l="en">Every mini-game inside is designed to be understood at a glance and enjoyed at your own pace. No punishing difficulty spikes, no endless grind — just satisfying, feel-good play.</p>
         <p data-l="zh">每一款迷你游戏都力求一眼就懂，让你按自己的节奏享受。没有惩罚性的难度飙升，没有无尽的肝度——只有令人满足的愉快游玩。</p>
         <ul class="about-list">
-          <li><span class="check">✓</span> <span data-l="en">Solo, AI, and nearby modes work without an internet account</span><span data-l="zh">单人、AI 和附近模式无需互联网账号即可使用</span></li>
-          <li><span class="check">✓</span> <span data-l="en">Remote friend play, direct messages, and group chat when online</span><span data-l="zh">联网后可进行远程好友对战、私聊和群聊</span></li>
-          <li><span class="check">✓</span> <span data-l="en">Ongoing improvements to audio, animation, accessibility, and stability</span><span data-l="zh">持续改进音效、动画、无障碍体验与稳定性</span></li>
+          <li><span class="check" aria-hidden="true">✓</span> <span data-l="en">Solo, AI, and nearby modes work without an internet account</span><span data-l="zh">单人、AI 和附近模式无需互联网账号即可使用</span></li>
+          <li><span class="check" aria-hidden="true">✓</span> <span data-l="en">Remote friend play, direct messages, and group chat when online</span><span data-l="zh">联网后可进行远程好友对战、私聊和群聊</span></li>
+          <li><span class="check" aria-hidden="true">✓</span> <span data-l="en">Ongoing improvements to audio, animation, accessibility, and stability</span><span data-l="zh">持续改进音效、动画、无障碍体验与稳定性</span></li>
         </ul>
       </div>
       <div class="about-visual">
@@ -151,8 +159,47 @@
     </div>
   </section>
 
+  <!-- Products & Services highlights -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow"><span data-l="en">Products &amp; Services</span><span data-l="zh">产品与服务</span></span>
+        <h2 data-l="en">Start with AirGameBox</h2>
+        <h2 data-l="zh">从 AirGameBox 开始</h2>
+        <p data-l="en">One free app with ten cheerful mini-games, plus friends, chat, profiles, and a pet. Everything lives on our products page.</p>
+        <p data-l="zh">一款免费应用，内置十款轻松小游戏，还有好友、聊天、个人资料和宠物。全部内容详见产品与服务页面。</p>
+      </div>
+      <div class="highlights-grid">
+        <div class="feature-card">
+          <div class="feature-icon fi-2" aria-hidden="true">🎮</div>
+          <h3 data-l="en">AirGameBox app</h3>
+          <h3 data-l="zh">AirGameBox 应用</h3>
+          <p data-l="en">The box itself: ten bite-sized games — from Block Battle and Gomoku to Pool and Tank Battle — in one free download for iPhone.</p>
+          <p data-l="zh">欢乐本体：十款小游戏——从方块大战、五子棋到台球和坦克大战——一款免费下载的 iPhone 应用。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon fi-1" aria-hidden="true">👥</div>
+          <h3 data-l="en">Friends &amp; play together</h3>
+          <h3 data-l="zh">好友与一起玩</h3>
+          <p data-l="en">Nearby multiplayer, remote friend play, direct messages, and group chat — online features included with the app.</p>
+          <p data-l="zh">附近联机、远程好友对战、私聊和群聊——这些在线功能随应用一并提供。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon fi-4" aria-hidden="true">🐾</div>
+          <h3 data-l="en">Profiles &amp; a pet</h3>
+          <h3 data-l="zh">个人资料与宠物</h3>
+          <p data-l="en">Create a profile, track your stats, and meet a lovable pet. Start as a guest — no account required.</p>
+          <p data-l="zh">创建个人资料、追踪战绩，还能遇见可爱的宠物。以访客身份即可开始——无需账号。</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="/products/" class="btn-secondary"><span data-l="en">View products &amp; services</span><span data-l="zh">查看产品与服务</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- Download CTA -->
-  <section class="section" id="download">
+  <section class="section alt" id="download">
     <div class="container">
       <div class="cta-band">
         <h2 data-l="en">Ready to open the box?</h2>
@@ -166,6 +213,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">

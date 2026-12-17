@@ -35,6 +35,44 @@
     });
   }
 
+  /* Mobile navigation: hamburger toggle with ARIA state, Escape/outside-click
+     close, close after following a link, and reset when resizing to desktop. */
+  function initNav() {
+    var toggle = document.querySelector('.nav-toggle');
+    var menu = document.getElementById('site-nav-menu');
+    if (!toggle || !menu) return;
+
+    function isOpen() { return menu.classList.contains('open'); }
+
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? L('Close menu', '关闭菜单') : L('Open menu', '打开菜单'));
+    }
+
+    toggle.addEventListener('click', function () { setOpen(!isOpen()); });
+
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && isOpen()) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!isOpen()) return;
+      if (!menu.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+    });
+
+    Array.prototype.forEach.call(menu.querySelectorAll('a'), function (a) {
+      a.addEventListener('click', function () { setOpen(false); });
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 820 && isOpen()) setOpen(false);
+    });
+  }
+
   function injectStyles() {
     if (document.getElementById('xv-toast-style')) return;
     var s = document.createElement('style');
@@ -91,6 +129,7 @@
 
   function enhance() {
     initLocale();
+    initNav();
     var links = document.querySelectorAll('a[href^="mailto:"]');
     Array.prototype.forEach.call(links, function (a) {
       a.addEventListener('click', function () {

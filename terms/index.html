@@ -26,13 +26,19 @@
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main"><span data-l="en">Skip to content</span><span data-l="zh">跳转到主要内容</span></a>
   <header class="site-header">
     <div class="container nav">
       <a href="/" class="logo"><img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">Xevigo</a>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu / 打开菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+      </button>
+      <ul class="nav-links" id="site-nav-menu">
         <li class="hide-mobile"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+        <li><a href="/products/"><span data-l="en">Products</span><span data-l="zh">产品</span></a></li>
         <li><a href="/support/"><span data-l="en">Support</span><span data-l="zh">支持</span></a></li>
         <li class="hide-mobile"><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
+        <li><a href="/terms/" aria-current="page"><span data-l="en">Terms</span><span data-l="zh">条款</span></a></li>
         <li><a href="https://apps.apple.com/app/id6777193583" class="nav-cta"><span data-l="en">Get the App</span><span data-l="zh">获取应用</span></a></li>
         <li><button class="lang-toggle" type="button" aria-label="Switch language / 切换语言">🌐 <span data-l="en">中文</span><span data-l="zh">EN</span></button></li>
       </ul>
@@ -47,7 +53,7 @@
     </div>
   </section>
 
-  <main class="content">
+  <main class="content" id="main">
     <p data-l="en">These Terms of Use ("Terms") govern your use of AirGameBox (the "App"), published by Xevigo ("we," "us," or "our"). By downloading or using the App, you agree to these Terms and our <a href="/privacy/">Privacy Policy</a>. If you do not agree, do not use the App.</p>
     <p data-l="zh">本使用条款（“条款”）适用于你对 Xevigo（“我们”）发布的 AirGameBox（“本应用”）的使用。下载或使用本应用即表示你同意本条款及我们的<a href="/privacy/">隐私政策</a>。如果你不同意，请勿使用本应用。</p>
 

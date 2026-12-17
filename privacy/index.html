@@ -26,12 +26,18 @@
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main"><span data-l="en">Skip to content</span><span data-l="zh">跳转到主要内容</span></a>
   <header class="site-header">
     <div class="container nav">
       <a href="/" class="logo"><img src="/assets/images/site-logo.png" alt="Xevigo logo" class="logo-mark">Xevigo</a>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Open menu / 打开菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+      </button>
+      <ul class="nav-links" id="site-nav-menu">
         <li class="hide-mobile"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+        <li><a href="/products/"><span data-l="en">Products</span><span data-l="zh">产品</span></a></li>
         <li><a href="/support/"><span data-l="en">Support</span><span data-l="zh">支持</span></a></li>
+        <li><a href="/privacy/" aria-current="page"><span data-l="en">Privacy</span><span data-l="zh">隐私</span></a></li>
         <li class="hide-mobile"><a href="/terms/"><span data-l="en">Terms</span><span data-l="zh">条款</span></a></li>
         <li><a href="https://apps.apple.com/app/id6777193583" class="nav-cta"><span data-l="en">Get the App</span><span data-l="zh">获取应用</span></a></li>
         <li><button class="lang-toggle" type="button" aria-label="Switch language / 切换语言">🌐 <span data-l="en">中文</span><span data-l="zh">EN</span></button></li>
@@ -48,7 +54,7 @@
     </div>
   </section>
 
-  <main class="content">
+  <main class="content" id="main">
     <p data-l="en">Xevigo ("we," "us," or "our") respects your privacy. This policy explains what AirGameBox (the "App") handles, why it is needed, how it is shared and retained, and the choices available to you.</p>
     <p data-l="zh">Xevigo（“我们”）尊重你的隐私。本政策说明 AirGameBox（“本应用”）会处理哪些信息、处理原因、共享与保留方式，以及你可以使用的隐私控制。</p>
 
